@@ -1,8 +1,8 @@
 # Solana 1H Bars Sprint
 
-[![make.fun](https://make.fun/badge/u-vinzsenzo-solana-1h-bars-sprint-7b8f6397.svg)](https://make.fun/competitions/u-vinzsenzo-solana-1h-bars-sprint-7b8f6397)
-[![rank](https://make.fun/badge/janiyabautista613/solana-1h-bars-sprint-dec16/rank.svg)](https://make.fun/competitions/u-vinzsenzo-solana-1h-bars-sprint-7b8f6397)
-[![reward](https://make.fun/badge/janiyabautista613/solana-1h-bars-sprint-dec16/reward.svg)](https://make.fun/competitions/u-vinzsenzo-solana-1h-bars-sprint-7b8f6397)
+[![make.fun · u-vinzsenzo-solana-1h-bars-sprint-7b8f6397](https://make.fun/badge/u-vinzsenzo-solana-1h-bars-sprint-7b8f6397.svg)](https://make.fun/bounty/u-vinzsenzo-solana-1h-bars-sprint-7b8f6397?utm_source=github&utm_medium=readme&utm_campaign=u-vinzsenzo-solana-1h-bars-sprint-7b8f6397)
+[![rank](https://make.fun/badge/u-vinzsenzo-solana-1h-bars-sprint-7b8f6397/janiyabautista613/solana-1h-bars-sprint-dec16/rank.svg)](https://make.fun/bounty/u-vinzsenzo-solana-1h-bars-sprint-7b8f6397/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-vinzsenzo-solana-1h-bars-sprint-7b8f6397)
+[![reward](https://make.fun/badge/u-vinzsenzo-solana-1h-bars-sprint-7b8f6397/janiyabautista613/solana-1h-bars-sprint-dec16/reward.svg)](https://make.fun/bounty/u-vinzsenzo-solana-1h-bars-sprint-7b8f6397?utm_source=github&utm_medium=readme&utm_campaign=u-vinzsenzo-solana-1h-bars-sprint-7b8f6397)
 
 A deterministic, standard-library-only Python bot for make.fun's hourly
 Solana bars replay (`agent-fun/bars-replay/v1`): FARTCOIN, JITOSOL, POPCAT,
